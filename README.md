@@ -33,7 +33,7 @@ No bill data ever leaves your laptop.
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/<your-username>/bill-splitter.git
+git clone https://github.com/vesuvius13/Bill-Splitter.git
 cd bill-splitter
 ```
 
